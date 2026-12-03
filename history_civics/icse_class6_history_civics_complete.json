@@ -1,0 +1,512 @@
+{
+  "metadata": {
+    "board": "ICSE",
+    "class": 6,
+    "subject": "History and Civics",
+    "textbook": "Cambridge Connection History and Civics - 6 / A Textbook of History & Civics for Class 6 (Goyal Brothers)",
+    "academic_year": "2026-27",
+    "data_type": "complete_chapter_content",
+    "total_themes": 8,
+    "description": "Exhaustive theme-level content with definitions, key concepts, timelines, important questions, and study notes for ICSE Class 6 History and Civics RAG system"
+  },
+  "history_themes": [
+    {
+      "id": 1,
+      "title": "The River Valley Civilizations",
+      "definitions": {
+        "Civilization": "An advanced stage of human society with cities, government, writing, law, complex institutions, specialization of labour, and social classes.",
+        "Neolithic Revolution": "The shift from hunting-gathering to farming and settled life (about 10,000 years ago), leading to the first villages and eventually cities.",
+        "River Valley Civilization": "Early urban civilizations that developed along fertile river valleys, benefiting from water for drinking, irrigation, and transport.",
+        "Urbanization": "The process of development of cities with planned layout, public buildings, and specialized occupations.",
+        "Cuneiform": "The wedge-shaped writing of the Mesopotamians, impressed on clay tablets with a reed stylus.",
+        "Hieroglyphics": "The picture writing of the ancient Egyptians, used on temple walls, tombs, and papyrus.",
+        "Ziggurat": "A stepped temple tower in Mesopotamian cities, dedicated to the city's patron god.",
+        "Pyramid": "A massive stone tomb with a square base and triangular sides, built for Egyptian pharaohs."
+      },
+      "why_settle_near_rivers": [
+        "Fresh water for drinking, bathing, and irrigation.",
+        "Fertile soil from annual river floods (alluvium) for farming.",
+        "Water transport for trade and communication.",
+        "Fish and other water resources for food.",
+        "Clay from river banks for making bricks and pottery.",
+        "Protection (rivers acted as natural barriers against invaders)."
+      ],
+      "indus_valley_civilization": {
+        "also_known_as": "Harappan Civilization (after Harappa, first site discovered in 1921 by Dayaram Sahni)",
+        "period": "c. 2500-1750 BCE (Bronze Age)",
+        "location": "Along the Indus River and its tributaries; present-day Pakistan and northwest India.",
+        "major_sites": {
+          "Harappa": "Punjab, Pakistan; first discovered site; granaries, burial grounds.",
+          "Mohenjo-daro": "Sindh, Pakistan; 'Mound of the Dead'; Great Bath, Great Granary, bronze Dancing Girl.",
+          "Lothal": "Gujarat, India; dockyard (port), bead-making, rice husk found.",
+          "Kalibangan": "Rajasthan, India; ploughed field, fire altars.",
+          "Dholavira": "Gujarat, India; water conservation system, large signboard.",
+          "Chanhudaro": "Sindh, Pakistan; bead factory, no citadel.",
+          "Rakhigarhi": "Haryana, India; largest Harappan site in India."
+        },
+        "town_planning": {
+          "grid_system": "Streets laid out in a grid pattern, intersecting at right angles.",
+          "division": "Each city divided into Citadel (upper, elevated, for rulers/priests) and Lower Town (for common people).",
+          "drainage": "Excellent covered drainage system with manholes; houses had bathrooms and latrines.",
+          "bricks": "Standardized baked bricks in ratio 4:2:1 (length:width:thickness) across all sites.",
+          "houses": "Multi-roomed houses around a central courtyard; some had wells; no windows on streets.",
+          "great_bath": "At Mohenjo-daro; waterproofed with bitumen; used for ritual bathing."
+        },
+        "society_and_economy": {
+          "occupation": "Farming (wheat, barley, peas, cotton), cattle rearing, crafts (pottery, bead-making, metalwork, weaving), trade.",
+          "cotton": "First people to produce cotton (called 'sindon' by Greeks); cotton fragments found at Mohenjo-daro.",
+          "trade": "Extensive internal and external trade; with Mesopotamia (Sumer); exported cotton cloth, beads, ivory, timber.",
+          "dockyard": "Lothal had a brick-built dockyard for ships; indicates maritime trade.",
+          "money": "No coins; trade by barter system."
+        },
+        "art_and_craft": {
+          "pottery": "Red and black pottery; painted grey ware; wheel-made.",
+          "seals": "Steatite seals with animal motifs (unicorn, bull, rhinoceros, elephant); inscribed with undeciphered script.",
+          "sculpture": "Bronze Dancing Girl (Mohenjo-daro), Priest-King bust, terracotta figurines.",
+          "jewellery": "Gold, copper, bronze, shell, carnelian, steatite; beads of various shapes.",
+          "beads": "Carnelian, steatite, gold, copper; bead-making factory at Chanhudaro and Lothal."
+        },
+        "writing_and_language": {
+          "script": "Indus script; pictographic; written from right to left; found on seals, pottery, copper plates.",
+          "undeciphered": "Script not yet deciphered; about 400-600 signs; language unknown (possibly Dravidian).",
+          "materials": "Inscribed on seals (steatite), pottery, copper tools, bronze mirrors."
+        },
+        "religion": {
+          "mother_goddess": "Worshipped as symbol of fertility; terracotta figurines found.",
+          "pashupati": "Seal showing a seated figure (proto-Shiva) surrounded by animals; considered Pashupati (Lord of Animals).",
+          "nature_worship": "Worshipped trees (peepal), animals (bull, unicorn, elephant, tiger), fire, water.",
+          "no_temples": "No temples found; Great Bath may have been used for ritual purification.",
+          "afterlife": "Belief in afterlife; dead buried with pottery, ornaments."
+        },
+        "decline": {
+          "causes": [
+            "Aryan invasions",
+            "Floods (silt deposits)",
+            "Drought and climate change",
+            "Deforestation",
+            "River Saraswati drying up",
+            "Decline in trade with Mesopotamia",
+            "Internal conflicts"
+          ],
+          "end": "By c. 1750 BCE, the civilization declined and cities were abandoned; people migrated east and south."
+        }
+      },
+      "mesopotamian_civilization": {
+        "location": "Between rivers Tigris and Euphrates; present-day Iraq; 'Mesopotamia' means 'land between two rivers' (Greek).",
+        "period": "c. 3500-500 BCE (one of the oldest civilizations).",
+        "cities": "Ur, Uruk, Babylon, Nineveh, Nippur, Lagash.",
+        "rivers": "Tigris (east) and Euphrates (west); unpredictable floods.",
+        "sumerians": "First civilization in Mesopotamia; invented cuneiform writing, wheel, plough, 60-based number system.",
+        "code_of_hammurabi": "Babylonian king (c. 1750 BCE); one of the earliest written law codes; 'eye for an eye, tooth for a tooth'; inscribed on a black stone pillar.",
+        "achievements": {
+          "writing": "Cuneiform (wedge-shaped) on clay tablets; used for records, literature, laws.",
+          "literature": "Epic of Gilgamesh (oldest known epic); stories of heroes, gods, flood.",
+          "mathematics": "Base-60 number system; geometry; algebra; concept of zero.",
+          "astronomy": "Studied stars and planets; 12-month calendar; predicted eclipses.",
+          "architecture": "Ziggurats (stepped temples); palaces; city walls.",
+          "medicine": "Diagnosed diseases; used herbs; believed in magic and gods."
+        },
+        "society": "Kings (Lugal) ruled; social classes: priests, nobles, commoners, slaves; women had some rights.",
+        "religion": "Polytheistic; gods: Anu (sky), Enlil (air), Ea (water), Inanna (love/war); ziggurats dedicated to gods.",
+        "decline": "Invasions by Akkadians, Amorites, Hittites, Assyrians, Persians; environmental degradation (soil salinity)."
+      },
+      "egyptian_civilization": {
+        "location": "Along river Nile; present-day Egypt; 'Gift of the Nile' (Herodotus); Nile floods predictably, depositing fertile silt.",
+        "period": "c. 3100-30 BCE (one of the longest-lasting civilizations).",
+        "rivers": "Nile (longest river in the world); annual floods (Akhet), planting (Peret), harvest (Shemu).",
+        "unification": "King Menes (Narmer) unified Upper and Lower Egypt (c. 3100 BCE); first pharaoh; founded Memphis as capital.",
+        "pharaohs": "Kings considered gods on earth (god-kings); absolute power; built pyramids as tombs; famous: Khufu, Khafre, Menkaure, Tutankhamun, Ramses II, Cleopatra.",
+        "achievements": {
+          "writing": "Hieroglyphics on papyrus, temple walls, tombs; Rosetta Stone (1799) helped decipher (by Champollion).",
+          "pyramids": "Tombs of pharaohs; Great Pyramid of Giza (Khufu) - one of 7 Wonders of Ancient World.",
+          "mummification": "Preservation of dead bodies; removed organs (canopic jars); wrapped in linen; believed in afterlife.",
+          "medicine": "Skilled surgeons; set bones; performed surgery; medical papyri (Ebers Papyrus).",
+          "mathematics": "Geometry (for building pyramids, measuring land); fractions; area and volume calculations.",
+          "astronomy": "365-day calendar (12 months of 30 days + 5 festival days); studied stars; solar calendar.",
+          "architecture": "Temples (Karnak, Luxor), obelisks, sphinx, tombs (Valley of the Kings).",
+          "papyrus": "Paper made from papyrus plant; used for writing."
+        },
+        "society": "Pharaoh at top; then vizier, priests, nobles, scribes, soldiers, farmers, slaves; scribes highly respected.",
+        "religion": "Polytheistic; gods: Ra (sun god), Osiris (underworld), Isis, Horus, Anubis; afterlife belief central; Book of the Dead.",
+        "women": "Some queens ruled (Hatshepsut, Cleopatra); women could own property, divorce, run businesses.",
+        "decline": "Invasions by Hyksos, Assyrians, Persians, Greeks (Alexander), Romans; internal strife; economic decline."
+      },
+      "chinese_civilization": {
+        "location": "Along rivers Huang Ho (Yellow River) and Yangtze; present-day China; 'Cradle of Chinese Civilization'.",
+        "period": "c. 1700 BCE onwards (one of the oldest continuous civilizations).",
+        "rivers": "Huang Ho (Yellow River) - 'Sorrow of China' (frequent floods); Yangtze (longest in Asia).",
+        "dynasties": {
+          "Xia": "First dynasty (legendary; Yu the Great controlled floods).",
+          "Shang": "c. 1700-1027 BCE; bronze work, oracle bones (for divination), writing.",
+          "Zhou": "c. 1027-256 BCE; Mandate of Heaven (king rules by divine right); iron tools; feudalism.",
+          "Qin": "221-206 BCE; Qin Shi Huangdi unified China; Great Wall started; standard weights, measures, script.",
+          "Han": "206 BCE-220 CE; Golden Age; Silk Road trade; paper invented; Confucianism state religion."
+        },
+        "achievements": {
+          "writing": "Chinese characters (logographic); on oracle bones, bamboo slips, silk, paper (invented by Cai Lun, 105 CE).",
+          "inventions": "Paper, compass, gunpowder, printing, silk, porcelain, umbrella, seismograph.",
+          "great_wall": "Built to protect from northern invaders (Xiongnu); started by Qin Shi Huangdi; ~21,000 km.",
+          "silk": "Sericulture discovered by Empress Leizu; silk road trade to Rome; secret closely guarded.",
+          "philosophy": "Confucianism (Confucius - moral code, respect for elders), Taoism (Lao-Tzu - harmony with nature).",
+          "agriculture": "Rice, millet, wheat; irrigation canals; terraced farming; silk production.",
+          "medicine": "Acupuncture, herbal medicine, moxibustion; concept of qi (life energy)."
+        },
+        "society": "Emperor at top (Son of Heaven); scholars, farmers, artisans, merchants; family-centered; filial piety.",
+        "religion": "Ancestor worship; Confucianism, Taoism, later Buddhism (from India, 1st century CE).",
+        "decline": "No single decline; dynasties rose and fell (Mandate of Heaven); invasions (Mongols, Manchus); became a republic (1912)."
+      },
+      "comparison_of_civilizations": [
+        {
+          "civilization": "Indus Valley",
+          "rivers": "Indus, Saraswati",
+          "writing": "Indus script (undeciphered)",
+          "notable": "Town planning, drainage, standardized bricks",
+          "decline": "Invasion, floods, river drying"
+        },
+        {
+          "civilization": "Mesopotamian",
+          "rivers": "Tigris, Euphrates",
+          "writing": "Cuneiform",
+          "notable": "Code of Hammurabi, Epic of Gilgamesh, wheel",
+          "decline": "Invasions, soil salinity"
+        },
+        {
+          "civilization": "Egyptian",
+          "rivers": "Nile",
+          "writing": "Hieroglyphics",
+          "notable": "Pyramids, mummification, calendar",
+          "decline": "Invasions (Persians, Greeks, Romans)"
+        },
+        {
+          "civilization": "Chinese",
+          "rivers": "Huang Ho, Yangtze",
+          "writing": "Chinese characters",
+          "notable": "Silk, Great Wall, paper, inventions",
+          "decline": "Dynastic cycles, invasions"
+        }
+      ],
+      "enriched_topics": []
+    },
+    {
+      "id": 2,
+      "title": "The Vedic Civilization",
+      "definitions": {
+        "Aryans": "Indo-European people who migrated to India around 1500 BCE, speaking Sanskrit and bringing the Vedic culture.",
+        "Sapta Sindhu": "Land of seven rivers (Indus and its tributaries) in present-day Punjab; early Aryan settlement.",
+        "Vedas": "Sacred texts of the Aryans; 'Veda' means knowledge. Four Vedas: Rig, Yajur, Sama, Atharva.",
+        "Rig Veda": "Oldest Veda; contains 1028 hymns (suktas) dedicated to various gods (Agni, Indra, Varuna, Soma).",
+        "Yajur Veda": "Contains formulas and instructions for performing sacrifices (yajnas).",
+        "Sama Veda": "Contains melodies and chants (saman) to be sung during sacrifices.",
+        "Atharva Veda": "Contains spells, charms, healing formulas, and philosophical hymns.",
+        "Upanishads": "Philosophical texts (also called Vedanta); discuss the nature of reality (Brahman), soul (Atman), and their unity.",
+        "Puranas": "Ancient tales and legends about gods, goddesses, creation, and genealogies of kings.",
+        "Vedic Age": "Period of Aryan civilization in India, divided into Early Vedic (1500-1000 BCE) and Later Vedic (1000-600 BCE).",
+        "Brahmavarta": "Land between rivers Saraswati and Drishadvati (Punjab); heartland of Early Vedic civilization.",
+        "Aryavarta": "Land of the Aryans; extended from Punjab to the Ganga-Yamuna doab in Later Vedic period.",
+        "Rajan": "Chief or king of a tribe (jana) in Early Vedic period; not an absolute monarch.",
+        "Varna": "Social class; four varnas: Brahmins (priests), Kshatriyas (warriors/rulers), Vaishyas (traders/farmers), Shudras (servants).",
+        "Ashrama": "Stage of life; four ashramas: Brahmacharya (student), Grihastha (householder), Vanaprastha (retiree), Sannyasa (renunciant).",
+        "Gurukul": "Residential school where students lived with the guru (teacher) and learned Vedas and other subjects.",
+        "Yajna": "Sacrificial ritual performed by Vedic people to please gods and seek blessings.",
+        "Sabha and Samiti": "Early Vedic assemblies; Sabha (council of elders), Samiti (general assembly of the tribe).",
+        "Dasa/Dasi": "Captives taken in war; became slaves in Aryan households."
+      },
+      "four_vedas": [
+        {
+          "veda": "Rig Veda",
+          "content": "1028 hymns (suktas) to gods (Agni, Indra, Varuna, Soma, Ushas)",
+          "importance": "Oldest and most important Veda"
+        },
+        {
+          "veda": "Yajur Veda",
+          "content": "Formulas and mantras for performing yajnas (sacrifices)",
+          "importance": "Guide for priests in rituals"
+        },
+        {
+          "veda": "Sama Veda",
+          "content": "Melodies and chants (mostly from Rig Veda) to be sung",
+          "importance": "Foundation of Indian music"
+        },
+        {
+          "veda": "Atharva Veda",
+          "content": "Spells, charms, healing formulas, philosophical hymns",
+          "importance": "Contains knowledge of medicine and philosophy"
+        }
+      ],
+      "upanishads_and_puranas": {
+        "upanishads": "108 principal texts; discuss Brahman (ultimate reality), Atman (soul), karma, reincarnation, moksha. Key concepts: 'Tat Tvam Asi' (Thou art that), 'Aham Brahmasmi' (I am Brahman).",
+        "puranas": "18 major Puranas; stories of gods (Vishnu, Shiva, Devi), creation, genealogies of kings. Examples: Vishnu Purana, Shiva Purana, Bhagavata Purana."
+      },
+      "epics": {
+        "Ramayana": "Written by Valmiki; story of Prince Rama of Ayodhya, his exile, abduction of wife Sita by Ravana, and rescue with help of Hanuman. Teaches dharma, duty, devotion. 24,000 verses.",
+        "Mahabharata": "Written by Vyasa; story of the Kurukshetra war between Pandavas and Kauravas (cousins). Contains Bhagavad Gita. 100,000 verses (longest epic in the world)."
+      },
+      "early_vedic_age": {
+        "period": "1500-1000 BCE",
+        "location": "Sapta Sindhu (Punjab region); Brahmavarta",
+        "political_organization": "Tribal (jana); Rajan (chief) not absolute; helped by Purohita (priest), Senani (commander); Sabha and Samiti (assemblies) checked the Rajan's power.",
+        "social_life": "Patriarchal family; monogamy common; position of women relatively good (could attend assemblies, study Vedas); no purdha system; sati not prevalent.",
+        "economic_life": "Pastoral (cattle rearing); agriculture (barley, rice); trade by barter; cows were main measure of wealth; no coins.",
+        "women_status": "Respected; could receive education; participated in rituals and assemblies; chose their husbands (svayamvara); prominent women sages (Gargi, Maitreyi).",
+        "religion": "Nature worship; gods: Indra (king of gods, rain, war), Agni (fire), Varuna (cosmic order), Soma (sacred drink), Ushas (dawn); yajnas central; no temples or images."
+      },
+      "later_vedic_age": {
+        "period": "1000-600 BCE",
+        "location": "Aryavarta (Ganga-Yamuna doab); eastward expansion",
+        "political_organization": "Tribes became kingdoms (rajya); Rajan became absolute monarch; royal ceremonies: Rajasuya (consecration), Ashvamedha (horse sacrifice); officials: Purohita, Suta, Bhagadugha.",
+        "social_life": "Varna system became rigid and hereditary; four varnas: Brahmins (priests, most privileged), Kshatriyas (rulers, warriors), Vaishyas (farmers, traders), Shudras (servants, denied Vedic education); position of women declined.",
+        "four_ashramas": "Brahmacharya (student life, learn Vedas under guru), Grihastha (householder, marry, raise family), Vanaprastha (retire to forest, meditation), Sannyasa (renounce world, seek moksha).",
+        "gurukul_system": "Residential school; student lived with guru; learned Vedas, Vedangas (grammar, phonetics, astronomy), martial arts; no fees (gurudakshina offered at end); lasted 12-20 years.",
+        "economic_life": "Agriculture became main occupation (iron plough); iron tools used; trade grew; crafts (pottery, metalwork, weaving) developed.",
+        "religion": "Rituals became complex and expensive; new gods: Vishnu, Shiva (Rudra), Brahma; rise of Brahminical dominance; Upanishadic philosophy emerged."
+      },
+      "enriched_topics": []
+    },
+    {
+      "id": 3,
+      "title": "Mahavira and Buddha - Great Preachers",
+      "definitions": {
+        "Jainism": "Religion founded by Vardhamana Mahavira (24th Tirthankara); emphasizes ahimsa (non-violence), truth, non-attachment.",
+        "Buddhism": "Religion founded by Gautama Buddha; teaches Four Noble Truths, Eight Fold Path, goal of Nirvana.",
+        "Tirthankara": "Saviour/spiritual teacher in Jainism; 24 Tirthankaras, Mahavira was the 24th.",
+        "Ahimsa": "Non-violence; not harming any living being by thought, word, or deed.",
+        "Karma": "Action and its consequences; cycle of birth and rebirth based on deeds.",
+        "Rebirth": "Cycle of birth, death, and rebirth based on karma.",
+        "Nirvana": "Liberation from cycle of rebirth; state of perfect peace and bliss.",
+        "Four Noble Truths": "Life is suffering; suffering has a cause (craving); suffering can end; Eight Fold Path leads to end of suffering.",
+        "Eight Fold Path": "Right View, Intention, Speech, Action, Livelihood, Effort, Mindfulness, Concentration.",
+        "Middle Path": "Buddha's teaching of avoiding extremes; path of moderation.",
+        "Dharmachakra": "Wheel of Law; Buddha's first sermon at Sarnath.",
+        "Triratna": "Three Jewels of Jainism: Right Faith, Right Knowledge, Right Conduct."
+      },
+      "key_points": [
+        "Mahavira (540-468 BCE) born in Kundagrama, Bihar; 24th and last Tirthankara.",
+        "Gautama Buddha (563-483 BCE) born as Prince Siddhartha in Lumbini.",
+        "Both preached in Magadha; both rejected caste system and ritual sacrifices.",
+        "Jainism spread widely under Chandragupta Maurya and Emperor Kharavela.",
+        "Buddhism spread under Emperor Ashoka to Sri Lanka, Central Asia, China.",
+        "Buddhist councils: Rajagriha (1st), Vaishali (2nd), Pataliputra (3rd), Kashmir (4th).",
+        "Jain sects: Digambara (sky-clad) and Svetambara (white-clad).",
+        "Buddhist sects: Hinayana (Theravada) and Mahayana."
+      ],
+      "web_enrichment": {
+        "sources": [
+          "knowledgeboat.com",
+          "edurev.in",
+          "krit.club"
+        ],
+        "notes": "Both religions emerged as reform movements against Brahmanical orthodoxy and costly yajnas."
+      }
+    },
+    {
+      "id": 4,
+      "title": "Rise of Kingdoms and Magadha",
+      "definitions": {
+        "Mahajanapada": "Great kingdom/state in ancient India (6th century BCE); 16 major Mahajanapadas.",
+        "Magadha": "Most powerful Mahajanapada in eastern India (modern Bihar); capital Rajagriha then Pataliputra.",
+        "Republic (Gana-Sangha)": "Political system where chiefs/assembly decide; e.g., Vajji, Lichchhavis.",
+        "Monarchy": "Political system with a hereditary king; e.g., Magadha, Kosala.",
+        "Rajagriha": "First capital of Magadha; surrounded by five hills.",
+        "Pataliputra": "Capital of Magadha on banks of Ganga; later Mauryan capital.",
+        "Haryanka Dynasty": "First dynasty of Magadha; Bimbisara and Ajatashatru were notable kings.",
+        "Bimbisara": "Haryanka king (544-492 BCE); expanded Magadha through marriage and conquest.",
+        "Ajatashatru": "Son of Bimbisara; defeated Vajji confederacy; built fort at Pataliputra.",
+        "Shishunaga Dynasty": "Second dynasty of Magadha; destroyed Avanti power.",
+        "Nanda Dynasty": "Third dynasty of Magadha; very wealthy with large army; overthrown by Chandragupta Maurya.",
+        "Avanti": "Mahajanapada in central India; capital Ujjain; rival of Magadha.",
+        "Vajji": "Confederacy of clans including Lichchhavis; capital Vaishali; defeated by Ajatashatru."
+      },
+      "key_points": [
+        "16 Mahajanapadas existed by 6th century BCE; Magadha became most powerful.",
+        "Magadha's rise due to: iron mines, elephants, strong army, fertile Ganga plains.",
+        "Bimbisara expanded through matrimonial alliances with Kosala, Vajji, Avanti.",
+        "Ajatashatru fought 16-year war with Vajji; used new weapons (mudgarpani, rathamushala).",
+        "Shishunaga dynasty ended Avanti's power permanently.",
+        "Nandas were very rich; had 200,000 infantry, 20,000 cavalry, 3,000 elephants.",
+        "Magadha's capital moved from Rajagriha to Pataliputra.",
+        "Rise of Magadha marked end of republics and rise of centralized monarchies."
+      ],
+      "web_enrichment": {
+        "sources": [
+          "knowledgeboat.com",
+          "edurev.in",
+          "krit.club"
+        ],
+        "notes": "Magadha's strategic location with iron ore, elephants, and fertile land made it dominant."
+      }
+    },
+    {
+      "id": 5,
+      "title": "The Mauryan Empire",
+      "definitions": {
+        "Mauryan Empire": "First large empire in India (322-185 BCE); founded by Chandragupta Maurya.",
+        "Chandragupta Maurya": "Founder of Mauryan Empire (322-298 BCE); defeated Seleucus Nicator.",
+        "Chanakya (Kautilya/ Vishnugupta)": "Teacher of Chandragupta; author of Arthashastra; mastermind behind Mauryan rise.",
+        "Arthashastra": "Treatise on statecraft, economics, and military strategy by Chanakya.",
+        "Seleucus Nicator": "Greek general of Alexander; ceded eastern territories to Chandragupta.",
+        "Bindusara": "Son of Chandragupta; expanded empire to Deccan; called 'Amitrochates' by Greeks.",
+        "Ashoka (Ashoka the Great)": "Greatest Mauryan king (268-232 BCE); embraced Buddhism after Kalinga War.",
+        "Kalinga War": "War in 261 BCE; huge bloodshed; led Ashoka to embrace Buddhism and non-violence.",
+        "Dhamma (Dharma)": "Ashoka's code of conduct; emphasized non-violence, tolerance, obedience to parents.",
+        "Rock Edicts": "Ashoka's inscriptions on rocks; 14 major rock edicts across empire.",
+        "Pillar Edicts": "Ashoka's inscriptions on polished sandstone pillars; famous Lion Capital at Sarnath.",
+        "Lion Capital": "Four lions standing back to back; adopted as India's National Emblem.",
+        "Sarnath": "Place where Buddha gave first sermon; site of famous Ashokan pillar.",
+        "Kalinga": "Ancient kingdom (modern Odisha); war here transformed Ashoka.",
+        "Pataliputra": "Mauryan capital; one of world's largest cities at the time.",
+        "Megasthenes": "Greek ambassador to Chandragupta's court; wrote 'Indica'."
+      },
+      "key_points": [
+        "Chandragupta Maurya founded empire in 322 BCE by defeating Nanda king.",
+        "Chanakya's Arthashastra guided Mauryan administration.",
+        "Seleucus Nicator ceded Afghanistan, Baluchistan, parts of Iran to Chandragupta (305 BCE).",
+        "Bindusara extended empire up to Karnataka (Deccan).",
+        "Ashoka's Kalinga War (261 BCE) killed 100,000+; Ashoka felt deep remorse.",
+        "Ashoka sent missionaries to Sri Lanka (son Mahinda, daughter Sanghamitta), Central Asia, Greece.",
+        "Ashoka's Dhamma: non-violence, religious tolerance, respect for elders, welfare of subjects.",
+        "Mauryan administration: centralized; provinces (Uparikas), districts (Ayuktas), villages.",
+        "Mauryan art: polished sandstone pillars, Sanchi Stupa, Barabar caves.",
+        "Empire declined after Ashoka; last king Brihadratha killed by Pushyamitra Shunga (185 BCE).",
+        "Megasthenes' Indica gives valuable account of Mauryan society and administration."
+      ],
+      "web_enrichment": {
+        "sources": [
+          "knowledgeboat.com",
+          "edurev.in",
+          "krit.club",
+          "ncert.nic.in"
+        ],
+        "notes": "Ashoka is one of the greatest rulers in world history; his edicts found across India, Nepal, Afghanistan."
+      }
+    },
+    {
+      "id": 6,
+      "title": "The Gupta Golden Age",
+      "definitions": {
+        "Gupta Empire": "Golden Age of India (320-550 CE); known for art, science, literature, mathematics.",
+        "Chandragupta I": "Founder of Gupta Empire (320 CE); married Kumaradevi (Lichchhavi princess).",
+        "Samudragupta": "Greatest Gupta ruler; 'Napoleon of India'; expanded empire through conquests.",
+        "Chandragupta II (Vikramaditya)": "Expanded empire to western India; court had Nine Gems (Navaratnas).",
+        "Nine Gems (Navaratnas)": "Nine scholars in Chandragupta II's court including Kalidasa, Amarasimha.",
+        "Kalidasa": "Greatest Sanskrit poet/dramatist; wrote Meghaduta, Raghuvamsha, Abhijnanashakuntalam.",
+        "Aryabhata": "Great mathematician-astronomer; calculated pi, Earth's rotation, solar/lunar eclipses.",
+        "Varahamihira": "Astronomer; wrote Brihat Samhita; contributed to astronomy and astrology.",
+        "Sushruta": "Great surgeon; 'Father of Surgery'; wrote Sushruta Samhita (plastic surgery, cataract).",
+        "Charaka": "Great physician; wrote Charaka Samhita on medicine and diagnosis.",
+        "Nalanda": "Famous ancient university in Bihar; center of Buddhist learning.",
+        "Golden Age": "Period of great achievements in art, science, literature, mathematics, philosophy.",
+        "Punch Marked Coins": "Early coins; Guptas issued gold (dinar), silver, copper coins with king's images.",
+        "Village Assembly (Sabha)": "Local self-government at village level during Gupta period."
+      },
+      "key_points": [
+        "Gupta period (320-550 CE) called Golden Age of India for cultural and scientific achievements.",
+        "Chandragupta I started Gupta era (320 CE); married Lichchhavi princess.",
+        "Samudragupta conquered North India; Allahabad Pillar inscription (by Harishena) lists his conquests.",
+        "Chandragupta II defeated Shakas; extended empire to Arabian Sea.",
+        "Fa-Hien (Chinese traveler) visited India during Chandragupta II; wrote about conditions.",
+        "Aryabhata: zero, decimal system, pi = 3.1416, Earth rotates on its axis.",
+        "Sushruta: plastic surgery (rhinoplasty), cataract surgery, 120 surgical instruments.",
+        "Kalidasa: Abhijnanashakuntalam is his masterpiece; also Meghaduta, Kumarasambhava.",
+        "Gupta art: Ajanta cave paintings, Sarnath Buddha statue, iron pillar of Delhi (no rust).",
+        "Iron Pillar of Delhi: made during Gupta period; 7m tall; rust-resistant for 1600+ years.",
+        "Gupta administration: decentralized; kings gave grants to Brahmins (agrahara).",
+        "Decline: Huna invasions, weak successors, feudatories declared independence."
+      ],
+      "web_enrichment": {
+        "sources": [
+          "knowledgeboat.com",
+          "edurev.in",
+          "krit.club",
+          "ncert.nic.in"
+        ],
+        "notes": "Gupta achievements in mathematics (zero, decimal), medicine (surgery), and literature shaped Indian civilization."
+      }
+    }
+  ],
+  "civics_themes": [
+    {
+      "id": 7,
+      "title": "Rural Local Self Government (Panchayati Raj)",
+      "definitions": {
+        "Local Self Government": "Government at local level (village, town, city); closest to people.",
+        "Panchayati Raj": "System of rural local self-government in India; three-tier structure.",
+        "Gram Panchayat": "Village-level governing body; headed by Sarpanch; members are Panchas.",
+        "Sarpanch": "Head of Gram Panchayat; elected by Gram Sabha members.",
+        "Panch": "Elected member of Gram Panchayat; represents a ward in the village.",
+        "Gram Sabha": "General assembly of all registered voters in a village; meets 2-4 times a year.",
+        "Ward": "Constituency within a village; each elects one Panch.",
+        "Panchayat Samiti (Kshetria Panchayat)": "Middle tier; links Gram Panchayats and Zila Parishad.",
+        "Zila Parishad (District Council)": "Top tier at district level; chaired by Chairman.",
+        "73rd Amendment (1992)": "Constitutional amendment giving constitutional status to Panchayati Raj.",
+        "Reservation": "Seats reserved for SC/ST, women (33%), and other backward classes in Panchayats.",
+        "Gram Kosh": "Panchayat's fund; sources: taxes, fees, government grants.",
+        "Development": "Improvement in quality of life: roads, schools, hospitals, water supply, sanitation."
+      },
+      "key_points": [
+        "Panchayati Raj is a three-tier system: Gram Panchayat (village), Panchayat Samiti (block), Zila Parishad (district).",
+        "Gram Sabha is the foundation; all adult villagers are members; approves plans and budgets.",
+        "Sarpanch and Panchas are directly elected by Gram Sabha members for 5-year term.",
+        "73rd Constitutional Amendment (1992) made Panchayati Raj a constitutional institution.",
+        "One-third (33%) of seats reserved for women; SC/ST seats in proportion to population.",
+        "Gram Panchayat functions: build and maintain roads, wells, street lights; primary schools; sanitation.",
+        "Panchayat Samiti coordinates activities of Gram Panchayats in a block.",
+        "Zila Parishad plans development at district level; monitors Panchayat Samitis.",
+        "Sources of Panchayat income: property tax, water tax, fees, government grants.",
+        "Panchayati Raj ensures democracy at grassroots; people participate in decision-making.",
+        "NREGA (2005): guarantees 100 days wage employment; implemented through Panchayats."
+      ],
+      "web_enrichment": {
+        "sources": [
+          "knowledgeboat.com",
+          "edurev.in",
+          "krit.club",
+          "indiacode.nic.in"
+        ],
+        "notes": "Panchayati Raj was recommended by Balwant Rai Mehta Committee (1957); Rajasthan was first state to implement (1959)."
+      }
+    },
+    {
+      "id": 8,
+      "title": "Urban Local Self Government (Municipal Corporations)",
+      "definitions": {
+        "Municipal Corporation": "Urban local self-government body for large cities; e.g., BMC Mumbai, NDMC Delhi.",
+        "Municipal Council (Nagar Palika)": "Urban local body for smaller towns and cities.",
+        "Nagar Panchayat": "Local body for transitional areas (rural to urban); smaller than Municipal Council.",
+        "Corporator (Councillor)": "Elected member of Municipal Corporation; represents a ward.",
+        "Mayor": "Head of Municipal Corporation; ceremonial head; elected by Corporators.",
+        "Municipal Commissioner": "Executive head; appointed by state government (IAS officer).",
+        "Ward": "Constituency in a city; each elects one Corporator.",
+        "74th Amendment (1992)": "Constitutional amendment giving constitutional status to Urban Local Bodies.",
+        "Municipal Tax": "Taxes collected by urban bodies: property tax, water tax, professional tax, octroi.",
+        "Civic Amenities": "Public services: water supply, sanitation, street lights, parks, hospitals, schools.",
+        "Slum": "Densely populated poor area with inadequate housing and sanitation.",
+        "Birth Certificate": "Official document certifying a person's birth; issued by Municipal Corporation.",
+        "Death Certificate": "Official document certifying a person's death; issued by Municipal Corporation.",
+        "Building Plan Approval": "Municipal Corporation approves building plans before construction.",
+        "Sanitation": "Keeping city clean; garbage collection, drainage, sewage treatment."
+      },
+      "key_points": [
+        "Three types of urban local bodies: Nagar Panchayat (transitional), Municipal Council (small towns), Municipal Corporation (big cities).",
+        "Municipal Corporation is headed by Mayor (ceremonial) and Municipal Commissioner (executive).",
+        "Corporators are directly elected by people of each ward for 5-year term.",
+        "74th Constitutional Amendment (1992) gave constitutional status to Urban Local Bodies.",
+        "Municipal Corporation functions: water supply, sanitation, street lights, roads, hospitals, schools, parks.",
+        "Sources of income: property tax, water tax, professional tax, fees, government grants.",
+        "Municipal Corporation issues: birth/death certificates, trade licenses, building plan approvals.",
+        "Ward Committees: help Corporators at ward level; involve citizens in local governance.",
+        "Municipal Councils have similar functions but smaller scale for smaller towns.",
+        "Urban Local Bodies play key role in urban development and civic amenities.",
+        "Swachh Bharat Mission (2014): cleanliness drive; implemented by Municipal Corporations."
+      ],
+      "web_enrichment": {
+        "sources": [
+          "knowledgeboat.com",
+          "edurev.in",
+          "krit.club",
+          "indiacode.nic.in"
+        ],
+        "notes": "Municipal Corporation of Delhi (MCD) is one of the largest municipal bodies in the world."
+      }
+    }
+  ]
+}
